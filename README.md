@@ -12,7 +12,7 @@ CCO is meant to be played casually with AFK tasks, leveling, and crafting. It al
 
 For Bugs please join our discord and post bug report in the bug report channel
 
-If there is a serious exploit please **don't** create an issue here, email me directly at [ching.huang.dexter@gmail.com](mailto:ching.huang.dexter@gmail.com).
+If there is a serious exploit please **don't** create an issue here, email me directly at [Muhammad Alif Adha Bin Samad](alifsamad609@gmail.com).[HackerOne Online]
 
 Requests and suggestions can be left on the [Discord server](https://discord.gg/kbjjdpWFPb).
 
